@@ -1,0 +1,22 @@
+{
+  "name": "weather-app-back",
+  "version": "1.0.0",
+  "description": "API for weather-app",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "test",
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "weather",
+    "weather-API",
+    "app"
+  ],
+  "author": "Argyn",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^10.12.0"
+  }
+}
