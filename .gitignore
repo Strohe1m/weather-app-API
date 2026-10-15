@@ -1,0 +1,22 @@
+node_modules/
+# enviorment  files
+.env
+.env
+.env.local
+.env.production
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor parameters
+.vscode/
+.idea/
