@@ -18,5 +18,8 @@
   "license": "ISC",
   "devDependencies": {
     "eslint": "^10.12.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.8"
   }
 }
