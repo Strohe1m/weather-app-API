@@ -1,8 +1,7 @@
 import { server } from './route.js';
 
-const port = 3000;
-const hostName = '127.0.0.1';
+const PORT = process.env.PORT || 3000;
 
-server.listen(port, hostName, () => {
+server.listen(PORT, hostName, () => {
     console.log(`Server is running on: http://${hostName}:${port}`)
 })
